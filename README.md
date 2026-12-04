@@ -1,4 +1,4 @@
-# ESP32-Based Drone Flight Controller (LiteWing ESP32 Kit)
+# ESP32-Based Drone (LiteWing ESP32 Kit)
 
 A custom multirotor drone flight controller built using the **LiteWing ESP32 Kit** and **MPU6050** IMU sensor, programmed in **C++ (Arduino IDE)** over 6 months at **Dnyanvilas College of Engineering (DVCOE), DBATU**.
 
