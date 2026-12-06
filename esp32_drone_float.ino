@@ -164,5 +164,3 @@ void loop() {
 
   readTelemetry();
 }
-nothing
-
